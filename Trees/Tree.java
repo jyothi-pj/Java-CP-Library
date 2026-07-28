@@ -1,6 +1,6 @@
-import java.util.*;
 
-public class TreeTemplate {
+
+public class Tree {
 
 
     // Tree Node
@@ -266,56 +266,6 @@ public class TreeTemplate {
 
 
 
-    // Main
-
-    public static void main(String[] args) {
-
-
-        /*
-              Example Tree
-
-                    1
-                   / \
-                  2   3
-                 / \
-                4   5
-
-        */
-
-
-        TreeNode root = new TreeNode(1);
-
-        root.left = new TreeNode(2);
-
-        root.right = new TreeNode(3);
-
-        root.left.left = new TreeNode(4);
-
-        root.left.right = new TreeNode(5);
-
-
-
-        System.out.println("Preorder:");
-        preorder(root);
-
-
-        System.out.println("\nInorder:");
-        inorder(root);
-
-
-        System.out.println("\nPostorder:");
-        postorder(root);
-
-
-        System.out.println("\nLevel Order:");
-        levelOrder(root);
-
-
-        System.out.println("\nHeight: " + height(root));
-
-        System.out.println("Nodes: " + countNodes(root));
-
-        System.out.println("Search 5: " + search(root,5));
-
-    }
+    
+   
 }
