@@ -1,6 +1,6 @@
 import java.util.*;
 
-public class BitTemplate {
+public class Bit {
 
 
     // Check ith bit is set or not
